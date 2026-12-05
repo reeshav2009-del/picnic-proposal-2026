@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1e8">
+  <title>A Little Picnic Proposal</title>
+  <style>
+    :root {
+      --paper: #fffdf8;
+      --ink: #3f4037;
+      --muted: #777568;
+      --accent: #8b7658;
+      --line: #e8dfd1;
+      --bg: #f4eee4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+      background:
+        radial-gradient(circle at 15% 12%, #ffffffa8 0 2px, transparent 3px),
+        radial-gradient(circle at 85% 82%, #ffffff9c 0 2px, transparent 3px),
+        var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .card {
+      width: min(100%, 620px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: clamp(28px, 7vw, 56px);
+      box-shadow: 0 18px 55px #59472a18;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border: 1px solid #eee6da;
+      border-radius: 11px;
+      pointer-events: none;
+    }
+    .content { position: relative; }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .19em;
+      font: 600 11px/1.5 Arial, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      margin: 13px 0 8px;
+      text-align: center;
+      font-size: clamp(30px, 7vw, 43px);
+      font-weight: normal;
+      line-height: 1.12;
+    }
+    .date {
+      text-align: center;
+      color: var(--muted);
+      font: 12px Arial, sans-serif;
+      letter-spacing: .12em;
+      margin-bottom: 30px;
+    }
+    .rule {
+      width: 54px;
+      height: 1px;
+      background: #b7a486;
+      margin: 0 auto 28px;
+    }
+    p {
+      font-size: 17px;
+      line-height: 1.75;
+      margin: 0 0 18px;
+    }
+    .salutation { font-size: 19px; }
+    .agenda {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0 23px;
+    }
+    .agenda li {
+      position: relative;
+      padding: 7px 0 7px 25px;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .agenda li::before {
+      content: "✦";
+      position: absolute;
+      left: 2px;
+      top: 8px;
+      color: var(--accent);
+      font-size: 13px;
+    }
+    .question {
+      text-align: center;
+      font-size: clamp(20px, 4.5vw, 25px);
+      line-height: 1.45;
+      margin: 25px 0 24px;
+      color: #66543d;
+    }
+    .signoff {
+      margin-top: 28px;
+      color: var(--muted);
+      font-style: italic;
+    }
+    .signature {
+      display: block;
+      margin-top: 5px;
+      color: var(--ink);
+      font-style: normal;
+    }
+    .footer {
+      text-align: center;
+      color: #9a907f;
+      font: 10px Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-top: 34px;
+    }
+    @media (max-width: 420px) {
+      .card { padding: 28px 25px; }
+      p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="content">
+      <div class="eyebrow">A rather important announcement</div>
+      <h1>A Little Picnic Proposal</h1>
+      <div class="date">12 DECEMBER 2026</div>
+      <div class="rule"></div>
+
+      <p class="salutation">Attention, Sharanya Ray.</p>
+
+      <p>Following careful consideration, extensive deliberation, and absolutely no consultation with the concerned party, I have a rather important proposal.</p>
+
+      <p>On the occasion of our school's picnic on 12th December 2026, I would like to formally request your company for the day.</p>
+
+      <p>The proposed arrangements include:</p>
+      <ul class="agenda">
+        <li>Unlimited conversations.</li>
+        <li>A generous amount of laughter.</li>
+        <li>A few new memories to add to our collection.</li>
+        <li>And, of course, excellent company (provided you accept).</li>
+      </ul>
+
+      <p>Now, jokes aside, I genuinely want to spend the day with you.</p>
+
+      <div class="question">So, Miss Ray, would you do me the honour of being my picnic partner?</div>
+
+      <p>Awaiting your response.</p>
+
+      <p class="signoff">— Your prospective picnic partner :)</p>
+
+      <div class="footer">End of proposal · Your move</div>
+    </div>
+  </main>
+</body>
+</html>
